@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Hägele's refined BMV lower bound and equality at (9,4)"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/hagele-2026-refined-bmv-94-all-dimensions?version=2"
+license: "CC-BY-4.0"

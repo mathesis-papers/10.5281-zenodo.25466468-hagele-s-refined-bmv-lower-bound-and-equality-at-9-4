@@ -1,0 +1,5 @@
+Subtracting 5720 times the outer product for W6 - W7 preserves positivity and rank 10 in both matrices.
+Cyclic coefficient identity: 715 words in 55 classes; all coefficients agree.
+Gram expansion: 225 terms; comparator coefficient -280800, all others 5200.
+Exact rational elimination: D and G are positive semidefinite of rank 10.
+Zero pivot columns: 1 in D, 5 in G.

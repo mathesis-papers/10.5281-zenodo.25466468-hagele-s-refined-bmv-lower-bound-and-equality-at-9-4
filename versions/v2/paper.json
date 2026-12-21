@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 76496,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "756957dba5b484887544fa213a6b3e4a66c01a22ce79b17c6d50b18a2e535e18",
+      "sha256": "756957dba5b484887544fa213a6b3e4a66c01a22ce79b17c6d50b18a2e535e18"
+    },
+    "source": {
+      "bytes": 9276,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "962e436e840c12055bccdfa481e795e41f60b0f72cde89b5c17ea523084464e5",
+      "sha256": "962e436e840c12055bccdfa481e795e41f60b0f72cde89b5c17ea523084464e5"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove the (9,4) case of Hägele’s conjectured lower bound (arXiv:2611.00129v1, §1, p. 2, (L_n,m)) in every finite dimension by a Gram identity for the stronger comparison (E_n,m). For positive semidefinite A and Hermitian B, the mean trace of the 715 words with nine A’s and four B’s dominates Tr((A^(9/4)B)^4). A square extracted from the identity gives a quantitative remainder and shows that equality holds exactly for commuting pairs.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "88f2d8c982780464acc082dd7370628400ded676",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/88f2d8c982780464acc082dd7370628400ded676/D5/S3/Quantum/Analysis/RefinedBMV/NineFour.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 76496,
+      "sha256": "756957dba5b484887544fa213a6b3e4a66c01a22ce79b17c6d50b18a2e535e18",
+      "url": "/api/v1/collected-papers/hagele-2026-refined-bmv-94-all-dimensions/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T23:53:23.925527050Z",
+    "record": "hagele-2026-refined-bmv-94-all-dimensions",
+    "repository_name": "10.5281-zenodo.25466468-hagele-s-refined-bmv-lower-bound-and-equality-at-9-4",
+    "source": {
+      "bytes": 9276,
+      "sha256": "962e436e840c12055bccdfa481e795e41f60b0f72cde89b5c17ea523084464e5",
+      "url": "/api/v1/collected-papers/hagele-2026-refined-bmv-94-all-dimensions/files/source?version=2"
+    },
+    "title": "Hägele's refined BMV lower bound and equality at (9,4)",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T23:53:23.925527050Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "hagele-2026-refined-bmv-94-all-dimensions"
+  }
+}

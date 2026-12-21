@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:hagele-2026-refined-bmv-94-all-dimensions:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "88f2d8c982780464acc082dd7370628400ded676",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/88f2d8c982780464acc082dd7370628400ded676/D5/S3/Quantum/Analysis/RefinedBMV/NineFour.lean"
+      },
+      "lineage": "collected:hagele-2026-refined-bmv-94-all-dimensions:s1",
+      "macros": {
+        "\\meantrace": "\\mathcal A_{9,4}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hagele-2026-refined-bmv-94-all-dimensions",
+      "scope": "in_scope",
+      "statement": "If $A\\succeq0$ and $B=B^*$, then\n\\begin{equation}\n \\meantrace(A,B)\\ \\ge\\ \\tr\\big((A^3B)(A^2B)^3\\big)\\ \\ge\\\n \\tr\\big((A^{9/4}B)^4\\big).\n\\end{equation}\nThe first difference is at least $\\|R\\|_F^2/50$.\nEquality between the endpoints holds if and only if $AB=BA$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Hägele's refined BMV lower bound and equality at (9,4)",
+      "toolchain": null,
+      "version": 2,
+      "work": "hagele-2026-refined-bmv-94-all-dimensions"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:hagele-2026-refined-bmv-94-all-dimensions:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "88f2d8c982780464acc082dd7370628400ded676",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/88f2d8c982780464acc082dd7370628400ded676/D5/S3/Quantum/Analysis/RefinedBMV/NineFour.lean"
+      },
+      "lineage": "collected:hagele-2026-refined-bmv-94-all-dimensions:s2",
+      "macros": {
+        "\\meantrace": "\\mathcal A_{9,4}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hagele-2026-refined-bmv-94-all-dimensions",
+      "scope": "in_scope",
+      "statement": "For Hermitian $H,K$ the following bound and its letter swap\nhold with equality exactly when $HK=KH$.\n\\[ \\meantrace(e^H,e^K)\\ge \\tr(e^{9H+4K}). \\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Hägele's refined BMV lower bound and equality at (9,4)",
+      "toolchain": null,
+      "version": 2,
+      "work": "hagele-2026-refined-bmv-94-all-dimensions"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:hagele-2026-refined-bmv-94-all-dimensions:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "88f2d8c982780464acc082dd7370628400ded676",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/88f2d8c982780464acc082dd7370628400ded676/D5/S3/Quantum/Analysis/RefinedBMV/NineFour.lean"
+      },
+      "lineage": "collected:hagele-2026-refined-bmv-94-all-dimensions:s3",
+      "macros": {
+        "\\meantrace": "\\mathcal A_{9,4}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hagele-2026-refined-bmv-94-all-dimensions",
+      "scope": "in_scope",
+      "statement": "For $A,B\\succeq0$, let $\\mathcal A_{4,9}(A,B)$ denote the mean with four\n$A$'s and nine $B$'s. Then\n$\\mathcal A_{4,9}(A,B)\\ge\\tr((A^{4/9}B)^9)$, with equality exactly\nwhen $AB=BA$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Hägele's refined BMV lower bound and equality at (9,4)",
+      "toolchain": null,
+      "version": 2,
+      "work": "hagele-2026-refined-bmv-94-all-dimensions"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "hagele-2026-refined-bmv-94-all-dimensions",
+  "revision": 2,
+  "problem_ids": [
+    "hagele-2026-refined-bmv-94-all-dimensions"
+  ],
+  "topic": "The refined Bessis–Moussa–Villani trace lower bound at bidegree (9,4)",
+  "title": "Hägele's refined BMV lower bound and equality at (9,4)",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We prove the (9,4) case of Hägele’s conjectured lower bound (arXiv:2611.00129v1, §1, p. 2, (L_n,m)) in every finite dimension by a Gram identity for the stronger comparison (E_n,m). For positive semidefinite A and Hermitian B, the mean trace of the 715 words with nine A’s and four B’s dominates Tr((A^(9/4)B)^4). A square extracted from the identity gives a quantitative remainder and shows that equality holds exactly for commuting pairs.",
+  "summary": "The Lean declarations in NineFour.lean establish the integer-gap, product and exponential bounds. Exact rational elimination supports the remainder. Written arguments characterize equality and give the reversed comparisons.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/88f2d8c982780464acc082dd7370628400ded676/D5/S3/Quantum/Analysis/RefinedBMV/NineFour.lean"
+}
