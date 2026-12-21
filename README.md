@@ -5,13 +5,15 @@
 We prove the (9,4) case of Hägele’s conjectured lower bound (arXiv:2611.00129v1, §1, p. 2, (L_n,m)) in every finite dimension by a Gram identity for the stronger comparison (E_n,m). For positive semidefinite A and Hermitian B, the mean trace of the 715 words with nine A’s and four B’s dominates Tr((A^(9/4)B)^4). A square extracted from the identity gives a quantitative remainder and shows that equality holds exactly for commuting pairs.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25466469](https://doi.org/10.5281/zenodo.25466469)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25466468](https://doi.org/10.5281/zenodo.25466468)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [hagele-2026-refined-bmv-94-all-dimensions](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hagele-2026-refined-bmv-94-all-dimensions?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Hägele's refined BMV lower bound and equality at (9,4). Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/hagele-2026-refined-bmv-94-all-dimensions?version=2
+Haobo Ma, Wenlin Zhang (2026). Hägele's refined BMV lower bound and equality at (9,4). Mathesis, version 2. https://doi.org/10.5281/zenodo.25466469
 
 ## Statement progress
 
